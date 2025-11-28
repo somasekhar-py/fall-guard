@@ -1,0 +1,7 @@
+{
+  "name": "FallGuard",
+  "description": "A personal safety application with fall detection, live monitoring, and emergency alerts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
